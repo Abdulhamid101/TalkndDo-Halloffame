@@ -1,6 +1,6 @@
 export const BRAND = {
   // Shown in the gothic wordmark at the top of the Hall of Fame.
-  name: 'Hall of Fame',
+  name: 'TalkndDo Hall of Fame',
   tagline: 'List of those who copped the merch',
   slots: 50,
 }
@@ -19,21 +19,30 @@ export const ADMIN_PASSCODE = 'TalkndDo'
 // ------------------------------------------------------------
 export const MERCH = [
   {
-    id: 'white-tee',
+    id: '1st_white-tee',
     name: 'Talking Doing White',
     subtitle: 'Limited edition',
     price: '₦25,000',
-    image: '',
-    soldOut: false,
+    image: './1st_drop_talknddo_white.jpeg',
+    soldOut: true,
   },
   {
-    id: 'black-tee',
+    id: '1st_black-tee',
     name: 'Talking Doing Black',
     subtitle: 'Limited edition',
     price: '₦25,000',
-    image: '',
+    image: './1st_drop_talknddo_black.jpeg',
+    soldOut: true,
+  },
+{
+    id: '2nd_black-tee',
+    name: 'Talking Doing Black',
+    subtitle: 'Limited edition',
+    price: '₦25,000',
+    image: './2nd_drop_talknddo_black.jpeg',
     soldOut: false,
   },
+
   {
     id: 'hoodie',
     name: 'Signature Hoodie',

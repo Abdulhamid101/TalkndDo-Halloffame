@@ -20,7 +20,7 @@ export const ADMIN_PASSCODE = 'TalkndDo'
 export const MERCH = [
   {
     id: '1st_white-tee',
-    name: 'Talking Doing White',
+    name: 'Talking Doing — The White Tee',
     subtitle: 'Limited edition',
     price: '₦25,000',
     image: './1st_drop_talknddo_white.jpeg',
@@ -28,7 +28,7 @@ export const MERCH = [
   },
   {
     id: '1st_black-tee',
-    name: 'Talking Doing Black',
+    name: 'Talking Doing — The Black Tee',
     subtitle: 'Limited edition',
     price: '₦25,000',
     image: './1st_drop_talknddo_black.jpeg',

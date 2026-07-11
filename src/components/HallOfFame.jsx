@@ -30,7 +30,7 @@ export default function HallOfFame({
 
       <div className="plaque">
         <div className="plaque-inner">
-          <div className="plaque-title">Those who copped the merch</div>
+          <div className="plaque-title">Wall of fame</div>
           <div className="plaque-count">
             {filled} / {slots} claimed
           </div>

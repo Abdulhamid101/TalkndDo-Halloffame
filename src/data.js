@@ -1,7 +1,7 @@
 export const BRAND = {
   // Shown in the gothic wordmark at the top of the Hall of Fame.
-  name: 'TalkndDo Hall of Fame',
-  tagline: 'List of those who copped the merch',
+  name: 'TalKanddo merch hall of fame',
+  tagline: 'Merch Hall of Fame.',
   slots: 50,
 }
 export const ADMIN_PASSCODE = 'TalkndDo'
@@ -18,29 +18,29 @@ export const ADMIN_PASSCODE = 'TalkndDo'
 //            when you restock.
 // ------------------------------------------------------------
 export const MERCH = [
-  {
-    id: '1st_white-tee',
-    name: 'Talking Doing — The White Tee',
-    subtitle: 'Limited edition',
-    price: '₦25,000',
-    image: './1st_drop_talknddo_white.jpeg',
-    soldOut: true,
-  },
+  // {
+  //   id: '1st_white-tee',
+  //   name: 'TalkandDo merch first drop',
+  //   subtitle: 'Limited edition',
+  //   price: '₦40,000',
+  //   image: './1st_drop_talknddo_white.jpeg',
+  //   soldOut: true,
+  // },
   {
     id: '1st_black-tee',
-    name: 'Talking Doing — The Black Tee',
+    name: 'TalkandDo merch first drop',
     subtitle: 'Limited edition',
-    price: '₦25,000',
+    price: '₦40,000',
     image: './1st_drop_talknddo_black.jpeg',
     soldOut: true,
   },
 {
     id: '2nd_black-tee',
-    name: 'Talking Doing Black',
+    name: 'TalkandDo merch first drop',
     subtitle: 'Limited edition',
-    price: '₦25,000',
+    price: '₦40,000',
     image: './2nd_drop_talknddo_black.jpeg',
-    soldOut: false,
+    soldOut: true,
   },
 
   {

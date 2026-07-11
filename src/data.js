@@ -45,10 +45,10 @@ export const MERCH = [
 
   {
     id: 'hoodie',
-    name: 'Signature Hoodie',
-    subtitle: 'Winter drop',
-    price: '₦45,000',
-    image: '',
+    name: 'TalkandDo merch first drop',
+    subtitle: 'Limited edition',
+    price: '₦40,000',
+    image: './second-drop.jpeg',
     soldOut: false,
   },
   {

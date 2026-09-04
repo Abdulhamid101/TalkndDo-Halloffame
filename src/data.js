@@ -36,7 +36,7 @@ export const MERCH = [
   },
 {
     id: '2nd_black-tee',
-    name: 'TalkandDo merch first drop',
+    name: 'TalkandDo merch second drop',
     subtitle: 'Limited edition',
     price: '₦40,000',
     image: './2nd_drop_talknddo_black.jpeg',
@@ -45,11 +45,11 @@ export const MERCH = [
 
   {
     id: 'hoodie',
-    name: 'TalkandDo merch first drop',
+    name: 'TalkandDo merch third drop',
     subtitle: 'Limited edition',
-    price: '₦40,000',
+    price: '₦45,000',
     image: './second-drop.jpeg',
-    soldOut: false,
+    soldOut: true,
   },
   {
     id: 'cap',
